@@ -51,8 +51,8 @@ components:
         valuesFiles:
           - values/upstream-values.yaml
     images:
-      - "sonarqube:24.12.0.100206-community"
-      - "busybox:1.37"
+      - "sonarqube:26.12.0.136340-community"
+      - "busybox:1.38"
 
   - name: sonarqube
     required: true
